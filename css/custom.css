@@ -1,0 +1,76 @@
+/* 文章头部标签行（标题下方显示分类与标签） */
+.post-meta-tags-header {
+  margin-top: 8px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.92);
+}
+.post-meta-tags-header .post-meta-icon {
+  margin-right: 6px;
+}
+.post-meta-tag {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.16);
+}
+.post-meta-tag:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+.post-meta-tag-sep {
+  margin: 0 4px;
+  opacity: 0.65;
+}
+
+/* 数据清洗样例表格样式 */
+.sample-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+  line-height: 1.2;
+  margin: 8px 0 16px;
+  background: #ffffff;
+  display: block;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.sample-table thead th {
+  background: #2b4c7e;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 4px 7px;
+  border: 1px solid #d6dee8;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+.sample-table tbody td {
+  padding: 2px 7px;
+  border: 1px solid #e3e9f0;
+  text-align: right;
+  color: #2c3a4b;
+}
+.sample-table tbody td:nth-child(1),
+.sample-table tbody td:nth-child(2),
+.sample-table tbody td:nth-child(3),
+.sample-table tbody td:nth-child(9) {
+  text-align: left;
+}
+.sample-table tbody tr:nth-child(even) {
+  background: #f7f9fc;
+}
+.sample-table tbody tr:hover {
+  background: #eef4fb;
+}
+.sample-box {
+  border: 1px solid #dce4ee;
+  border-radius: 8px;
+  padding: 10px 14px 4px;
+  margin: 16px 0 24px;
+  background: #fbfcfe;
+}
+.sample-box h4 {
+  margin: 4px 0 8px;
+  color: #2b4c7e;
+  font-size: 15px;
+}
